@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h2>Task Manager</h2>
+        <div>
+            <span id="userName">Welcome!</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+
+        <h1>My Dashboard</h1>
+        <p>Manage your tasks and track your progress.</p>
+
+        <!-- Task Statistics -->
+        <section class="stats-container">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <p id="progressTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+        </section>
+
+        <!-- Add or Edit Task -->
+        <section class="task-form-section">
+
+            <h2 id="formTitle">Add New Task</h2>
+
+            <form id="taskForm">
+
+                <label>Task Title</label>
+                <input type="text" id="title"
+                       placeholder="Enter task title" required>
+
+                <label>Description</label>
+                <textarea id="description"
+                          placeholder="Enter task description"></textarea>
+
+                <label>Status</label>
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <label>Priority</label>
+                <select id="priority">
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <label>Due Date</label>
+                <input type="date" id="dueDate">
+
+                <button type="submit" id="submitBtn">
+                    Add Task
+                </button>
+
+                <button type="button" id="cancelEditBtn"
+                        class="cancel-btn" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="taskMessage"></p>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="task-list-section">
+
+            <h2>My Tasks</h2>
+
+            <div class="filter-container">
+
+                <input type="search" id="searchInput"
+                       placeholder="Search tasks...">
+
+                <select id="statusFilter">
+                    <option value="All">All Tasks</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+            </div>
+
+            <div id="tasksContainer" class="tasks-container"></div>
+
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
