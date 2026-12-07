@@ -1,6 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/auth";
-
+const API_URL = "https://task-management-app-lake-five.vercel.app/api/auth";
 // Display messages on the page
 function showMessage(message, isSuccess = false) {
     const messageElement = document.getElementById("message");
