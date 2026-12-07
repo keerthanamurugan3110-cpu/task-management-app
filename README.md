@@ -213,6 +213,16 @@ The application is deployed using Vercel.
 
 This project demonstrates full-stack web development, REST API integration, user authentication, database connectivity, CRUD operations and application deployment.
 
+## Live Application
+
+- Frontend: https://keerthana-task-manager-frontend.vercel.app/
+- Dashboard: https://keerthana-task-manager-frontend.vercel.app/dashboard.html
+- Backend: https://task-management-app-lake-five.vercel.app/
+
+## GitHub Repository
+
+https://github.com/keerthanamurugan3110-cpu/task-management-app
+
 ## Author
 
 **KEERTHANA K M**
